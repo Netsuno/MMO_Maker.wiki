@@ -1,48 +1,46 @@
-# Référence — Social & échanges (protocole v11 **prévu**)
+# Référence — Social & échanges (v11 prévu)
+
+← [[Référence]]
 
 Source gel : [`../progress/phase-10-beta-release/SOCIAL_PROTOCOL_FREEZE.md`](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/SOCIAL_PROTOCOL_FREEZE.md).
 
-> **État : absent du runtime.** Premier commit produit qui ajoute Party/Guild ou 80–86 doit passer `FrogWireProtocol.Version` à **11**.
+> **Non livré.** Premier commit produit 80–86 ⇒ `FrogWireProtocol.Version = 11`.
 
-## SocialRequest (80) — prévu
+## Demande sociale (80)
 
-| | |
-| --- | --- |
-| **Rôle** | Enveloppe multiplexée C→S (groupe / guilde / amis / blocage) |
-| **Entrées** | `kind` u8 + `action` u8 + `request_id` Guid + payload |
-| **Sorties** | Voir SocialResult / Snapshot / Event |
-| **Erreurs** | À définir à l’implémentation (gel § règles métier) |
-| **État** | Prévu P10-1 — **absent** |
-
-## SocialResult (81) — prévu
+`SocialRequest` — prévu P10-1
 
 | | |
 | --- | --- |
-| **Rôle** | Réponse à une SocialRequest |
-| **Entrées** | — (S→C) |
-| **Sorties** | `kind` + `action` + `request_id` + succès bool + message UTF-8 borné + ids |
-| **État** | Prévu P10-1 — **absent** |
+| **Rôle** | Enveloppe C→S (groupe / guilde / amis / blocage) |
+| **Entrées** | `kind` + `action` + `request_id` + payload |
+| **Sorties** | Voir résultat / snapshot / événement |
+| **État** | Non livré |
 
-## SocialSnapshot (82) — prévu
+## Résultat social (81)
 
-| | |
-| --- | --- |
-| **Rôle** | État liste (un domaine à la fois : groupe **ou** guilde **ou** amis **ou** blocage) |
-| **Sorties** | Snapshot côté client |
-| **État** | Prévu P10-1 — **absent** |
-
-## SocialEvent (83) — prévu
+`SocialResult` — prévu P10-1
 
 | | |
 | --- | --- |
-| **Rôle** | Poussée (invitation, expiration, départ, transfert chef, présence) |
-| **État** | Prévu P10-1 — **absent** |
+| **Rôle** | Réponse à une demande sociale |
+| **Sorties** | succès + message borné + ids |
+| **État** | Non livré |
 
-## TradeRequest / TradeResult / TradeSnapshot (84–86) — prévus
+## Liste sociale (82) / Événement social (83)
 
 | | |
 | --- | --- |
-| **Rôle** | Échange P2P objets + or (transaction unique, revision) |
-| **Entrées** | `action` + `trade_id` + `request_id` + payload |
-| **Sorties** | Résultat + snapshot offre + drapeaux confirm |
-| **État** | Prévu P10-2 — **absent** (boutique/banque ≠ trade joueur) |
+| **Rôle** | Snapshot liste **ou** poussée (invite, départ, présence…) |
+| **État** | Non livré |
+
+## Échange joueur (84–86)
+
+`TradeRequest` / `TradeResult` / `TradeSnapshot` — prévu P10-2
+
+| | |
+| --- | --- |
+| **Rôle** | Échange P2P objets + or |
+| **Entrées** | `action` + `trade_id` + `request_id` |
+| **Sorties** | Offre + confirmations |
+| **État** | Non livré (boutique/banque ≠ trade) |

@@ -1,9 +1,27 @@
 # Référence — Protocole filaire (v10)
 
-**Version wire actuelle :** `FrogWireProtocol.Version = 10` (`Frog.Core/Constants/FrogWireProtocol.cs`).  
-**Source opcodes :** `Frog.Core/Enums/PacketId.cs`.
+← [[Référence]]
 
-> Fiches progressives. Détail binaire exact = code + tests ; ici : rôle + entrées/sorties utiles aux auteurs de clients / outils.
+**Version wire :** `FrogWireProtocol.Version = 10`  
+**Source :** `Frog.Core/Enums/PacketId.cs`
+
+> Détail binaire = code + tests. Ici : rôle + entrées/sorties utiles.
+
+## Index opcodes
+
+| Opcode | Nom humain | État |
+| --- | --- | --- |
+| 1 | Hello | Disponible |
+| 2–3 | Connexion compte | Disponible |
+| 6–7 | Création de compte | Disponible (bêta fermée absente) |
+| 8 / 33 / 9 | Déplacement / sync position | Disponible |
+| 15–16 | Chat | Disponible (canaux 0–2) |
+| 21–26 | Personnages | Disponible |
+| 31–32 | Interaction tuile | Disponible |
+| 34 | Patch drapeaux monde | Rejeté en prod PG |
+| 38–76 | Inventaire, combat, boutique, banque, quêtes, craft… | Disponible — voir [[Référence-Actions-joueur]] |
+| 78–79 | Modération | Disponible |
+| 80–86 | Social / trade | Non livré — [[Référence-Social-Trade]] |
 
 ## Hello (1)
 
@@ -11,91 +29,85 @@
 | --- | --- |
 | **Rôle** | Annonce serveur + version protocole |
 | **Entrées** | (S→C) message UTF-8 + version u16 |
-| **Sorties** | Client aligne sa version attendue |
-| **Erreurs** | Incompatibilité de version → pas de session utile |
-| **État** | Livré |
+| **Sorties** | Client aligne sa version |
+| **Erreurs** | Version incompatible → pas de session utile |
+| **État** | Disponible |
 
-## LoginRequest / LoginResult (2 / 3)
+## Connexion compte (2 / 3)
+
+`LoginRequest` / `LoginResult`
 
 | | |
 | --- | --- |
 | **Rôle** | Authentifier un compte |
-| **Entrées** | Identifiants (formes wire : voir codecs login) |
-| **Sorties** | Succès/échec + message court ; session si OK |
-| **Erreurs** | Identifiants invalides ; rate-limit (clé IP:port — limite connue Phase 9) |
-| **État** | Livré |
+| **Entrées** | Identifiants (jamais d’exemple de secret ici) |
+| **Sorties** | Succès/échec + session si OK |
+| **Erreurs** | Identifiants invalides ; rate-limit (IP:port) |
+| **État** | Disponible |
 
-## RegisterRequest / RegisterResult (6 / 7)
+## Création de compte (6 / 7)
+
+`RegisterRequest` / `RegisterResult`
 
 | | |
 | --- | --- |
 | **Rôle** | Créer un compte |
 | **Entrées** | Données d’inscription |
 | **Sorties** | Succès/échec |
-| **Erreurs** | Nom pris / validation |
-| **État** | Livré — **bêta fermée absente** (pas d’invitation) ; à resserrer P10-5 |
+| **État** | Disponible — invitations fermées = **Non livré** (P10-5) |
 
-## CharacterList / Select / Create (21–26)
+## Personnages (21–26)
 
 | | |
 | --- | --- |
 | **Rôle** | Lister, choisir ou créer un personnage |
-| **Entrées** | Session authentifiée ; nom / id selon opcode |
-| **Sorties** | Liste JSON `{ id, name }` ; résultats courts type LoginResult |
-| **Erreurs** | Session absente ; nom invalide |
-| **État** | Livré |
+| **Entrées** | Session authentifiée ; nom / id |
+| **Sorties** | Liste `{ id, name }` ; perso actif |
+| **État** | Disponible |
 
-## MoveRequest / PositionSyncRequest / PositionUpdate (8 / 33 / 9)
-
-| | |
-| --- | --- |
-| **Rôle** | Déplacement ; sync pixel validée serveur |
-| **Entrées** | Direction ou centre pixel (Int32×2) |
-| **Sorties** | `PositionUpdate` diffusé si valide |
-| **Erreurs** | Vitesse / collisions refusées (pas de téléport client) |
-| **État** | Livré |
-
-## InteractRequest / InteractResult (31 / 32)
+## Déplacement (8 / 33 / 9)
 
 | | |
 | --- | --- |
-| **Rôle** | Interaction tuile courante (événements carte) |
+| **Rôle** | Déplacer le perso ; sync pixel validée serveur |
+| **Entrées** | Direction ou centre pixel |
+| **Sorties** | `PositionUpdate` si valide |
+| **Erreurs** | Vitesse / collisions refusées |
+| **État** | Disponible |
+
+## Interaction tuile (31 / 32)
+
+| | |
+| --- | --- |
+| **Rôle** | Déclencher l’événement sur la tuile courante |
 | **Entrées** | Guid `activationId` (v10) |
-| **Sorties** | Résultat corrélé + effets événement |
-| **Erreurs** | Activation invalide / hors portée |
-| **État** | Livré |
+| **Sorties** | Résultat corrélé + effets |
+| **État** | Disponible |
 
-## ChatSend / ChatMessage (15 / 16)
+## Chat (15 / 16)
 
 | | |
 | --- | --- |
 | **Rôle** | Envoyer / recevoir du chat |
-| **Entrées** | Canal + texte ; canaux v10 : Global 0 / Map 1 / Whisper 2 **uniquement** |
-| **Sorties** | `ChatMessage` aux destinataires |
-| **Erreurs** | Canal autre que 0–2 **rejeté** ; mute |
-| **État** | Livré — Party/Guild = v11 (voir social) |
+| **Entrées** | Canal 0 Global / 1 Map / 2 Whisper + texte |
+| **Sorties** | Message aux destinataires |
+| **Erreurs** | Autre canal **rejeté** ; mute |
+| **État** | Disponible — Party/Guild = Non livré |
 
-## ModerateRequest / ModerateResult (78 / 79)
+## Modération (78 / 79)
 
 | | |
 | --- | --- |
 | **Rôle** | Mute / kick / ban (opérateur) |
-| **Entrées** | Cible + action (voir P9-1) |
-| **Sorties** | Résultat + effet session |
-| **Erreurs** | Pas opérateur ; cible invalide |
-| **État** | Livré Phase 9 |
+| **Entrées** | Cible + action |
+| **Sorties** | Effet session |
+| **Erreurs** | Pas opérateur |
+| **État** | Disponible |
 
-## WorldFlagsPatchRequest (34)
+## Patch drapeaux monde (34)
 
 | | |
 | --- | --- |
-| **Rôle** | Patch drapeaux monde côté wire |
-| **Entrées** | Payload JSON booléens |
-| **Sorties** | — |
+| **Rôle** | Patch drapeaux côté wire |
 | **Erreurs** | **Rejeté** en production PostgreSQL |
-| **État** | Rejet volontaire (sécurité) |
-
-## Inventaire / économie (38–59) — aperçu
-
-Opcodes livrés : `InventorySnapshot`, equip/unequip, drop/pickup, shop buy/sell, bank deposit/withdraw/snapshot, combat/spell/respawn, catalogues publiés, dialogue 66–68, quêtes 69–71, craft (suite enum).  
-Fiches détaillées : [actions-joueur.md](actions-joueur.md).
+| **État** | Rejet volontaire |

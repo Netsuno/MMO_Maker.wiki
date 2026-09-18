@@ -16,13 +16,13 @@ Chaque fiche répond : **qu’est-ce que j’entre → qu’est-ce que j’obtie
 
 ## Par public
 
-| Public | Page |
-| --- | --- |
-| Joueur | [[Référence-Actions-joueur]] |
-| Auteur | [[Référence-Éditeur]] |
-| Ops | [[Référence-Ops-CLI]] |
-| Dev — protocole v10 | [[Référence-Protocole]] |
-| Dev — social/trade v11 | [[Référence-Social-Trade]] |
+| Public | Page | Contenu |
+| --- | --- | --- |
+| Joueur | [[Référence-Actions-joueur]] | Banque, boutique, quêtes, craft, dialogue |
+| Auteur | [[Référence-Éditeur]] | Publish, événements typés |
+| Ops | [[Référence-Ops-CLI]] | publish-frog, overlay, backup |
+| Dev — protocole v10 | [[Référence-Protocole]] | Opcodes livrés |
+| Dev — social/trade v11 | [[Référence-Social-Trade]] | 80–86 prévus / absents |
 
 ## Voir aussi
 

@@ -1,48 +1,39 @@
 # Référence — Ops / CLI
 
-## `scripts/publish-frog.sh` / `publish-frog.ps1`
+← [[Référence]]
+
+## Publier les layouts (`publish-frog`)
 
 | | |
 | --- | --- |
-| **Rôle** | Produire les layouts publish (server/client/editor) |
-| **Entrées** | `--target` (`server-linux-x64`, `client-win-x64`, …) ; SDK 8.0.424 |
-| **Sorties** | Arbres sous `artifacts/publish/…` (gitignoré) |
-| **Erreurs** | SDK manquant ; échec `dotnet publish` |
+| **Rôle** | Produire server / client / editor publish |
+| **Entrées** | `--target` ; SDK 8.0.424 |
+| **Sorties** | Arbres `artifacts/publish/…` |
 | **Guide** | [PACKAGING_GUIDE](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-09-distribution-admin-hardening/PACKAGING_GUIDE.md) |
-| **État** | Scripts **oui** ; client/éditeur autonomes **non prouvés** |
+| **État** | Scripts oui · client/éditeur autonomes non prouvés |
 
-## `scripts/run-packaged-server.sh`
+## Lancer le serveur packagé
+
+`scripts/run-packaged-server.sh`
 
 | | |
 | --- | --- |
-| **Rôle** | Lancer l’hôte serveur depuis un dossier publish |
+| **Rôle** | Démarrer l’hôte depuis un dossier publish |
 | **Entrées** | Répertoire publish + overlay local |
-| **Sorties** | Processus serveur |
-| **Erreurs** | Overlay / PG / monde publié manquant |
-| **État** | Serveur Linux prouvé (tests packaged) |
+| **État** | Serveur Linux prouvé |
 
-## Overlay config
+## Overlay de configuration
 
 | | |
 | --- | --- |
-| **Rôle** | Activer PostgreSQL et le bind sans commit de secrets |
-| **Entrées** | Fichier local gitignoré **ou** variable d’env documentée dans le runbook |
-| **Sorties** | Démarrage accepté / refusé (placeholders sur bind public) |
+| **Rôle** | Activer PostgreSQL / bind sans commit de secrets |
+| **Entrées** | Fichier local gitignoré **ou** variable d’env (noms seulement ici) |
 | **Guide** | [OPERATIONS_RUNBOOK](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-09-distribution-admin-hardening/OPERATIONS_RUNBOOK.md) |
-| **État** | Livré Phase 9 |
+| **État** | Disponible Phase 9 |
 
-## Backup / restore
+## Sauvegarde / restauration
 
 | | |
 | --- | --- |
 | **Rôle** | Dump / restore PG + vérif login |
-| **Entrées** | Outils PG + base cible |
-| **Sorties** | Base restaurée |
-| **Erreurs** | Dump incomplet |
-| **État** | Partiel — sanctions / social / trade **pas** encore dans la campagne restore (P10-7) |
-
-## À remplir (P10)
-
-- Outil reset mot de passe / invitations / grant GM  
-- Job CI charge 25×60  
-- TLS opérable  
+| **État** | Partiel — sanctions/social/trade = P10-7 |

@@ -1,60 +1,55 @@
 # Référence — Actions joueur
 
-Fiches pour les opérations gameplay déjà sur le fil (Phases 7–8) ou à venir.
+← [[Référence]]
 
-## BankDepositRequest / BankWithdrawRequest (55–58)
-
-| | |
-| --- | --- |
-| **Rôle** | Déposer / retirer vers la banque du personnage |
-| **Entrées** | Slot / quantité (wire binaire — voir codecs banque) |
-| **Sorties** | Result + `BankSnapshot` (59) |
-| **Erreurs** | Fonds insuffisants ; slot invalide |
-| **Guide** | — |
-| **État** | Livré |
-
-## ShopBuyRequest / ShopSellRequest (51–54)
+## Banque — déposer / retirer (55–58)
 
 | | |
 | --- | --- |
-| **Rôle** | Achat / vente PNJ boutique |
-| **Entrées** | Identifiants boutique / item / qty |
-| **Sorties** | Result + inventaire / or mis à jour |
-| **Erreurs** | Stock / or insuffisant |
-| **État** | Livré — **≠** échange joueur (84–86) |
+| **Rôle** | Déposer ou retirer vers la banque du personnage |
+| **Entrées** | Slot / quantité |
+| **Sorties** | Résultat + snapshot banque (59) |
+| **Erreurs** | Fonds / slot invalide |
+| **État** | Disponible |
 
-## QuestTurnInRequest / QuestTurnInResult (70 / 71)
+## Boutique PNJ — acheter / vendre (51–54)
+
+| | |
+| --- | --- |
+| **Rôle** | Achat / vente chez un PNJ |
+| **Entrées** | Boutique / item / quantité |
+| **Sorties** | Inventaire / or mis à jour |
+| **État** | Disponible — **≠** échange joueur |
+
+## Quêtes — rendre (70 / 71)
 
 | | |
 | --- | --- |
 | **Rôle** | Rendre une quête (idempotent) |
 | **Entrées** | Quête + `requestId` |
-| **Sorties** | Résultat + journal (`QuestJournalSnapshot` 69) |
-| **Erreurs** | Objectifs incomplets ; replay |
-| **État** | Livré |
+| **Sorties** | Résultat + journal (69) |
+| **État** | Disponible |
 
-## Craft (opcodes craft Phase 8)
+## Craft — fabriquer (72 / 73)
 
 | | |
 | --- | --- |
-| **Rôle** | Craft recette avec `requestId` idempotent |
-| **Entrées** | Recette + requestId |
+| **Rôle** | Craft une recette (idempotent) |
+| **Entrées** | Recette + `requestId` |
 | **Sorties** | Résultat + inventaire |
-| **Erreurs** | Ingrédients / métier manquants |
-| **État** | Livré (détail wire : enum `PacketId` suite craft) |
+| **État** | Disponible |
 
-## DialogueChoiceRequest (67 / 68)
+## Dialogue — choisir (67 / 68)
 
 | | |
 | --- | --- |
 | **Rôle** | Choisir une option de dialogue |
-| **Entrées** | Token session opaque + index choix |
-| **Sorties** | `DialogueStatePush` / result |
-| **Erreurs** | Token invalide / expiré |
-| **État** | Livré |
+| **Entrées** | Token session + index |
+| **Sorties** | Nouvel état dialogue |
+| **Erreurs** | Token invalide |
+| **État** | Disponible |
 
-## À remplir (au fil des lots)
+## À remplir
 
 - Groupes / guildes / amis / blocage — P10-1  
-- Trade P2P — P10-2  
-- Aide / rebind / version UI — P10-3  
+- Échange P2P — P10-2  
