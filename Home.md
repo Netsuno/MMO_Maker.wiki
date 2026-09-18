@@ -12,7 +12,7 @@ Documentation pour la **bêta**. Choisis ton parcours : jouer, ou créer du cont
 
 1. [[Joueur]] *ou* [[Auteur]]
 2. [[Bugs]] — signaler un problème
-3. [[Référence]] — référence (dev / ops)
+3. [[Référence]] — API par sous-projet (Core, Client, …)
 4. [[Ops]] — seulement si tu opères le serveur
 
 ## Guides
@@ -20,7 +20,7 @@ Documentation pour la **bêta**. Choisis ton parcours : jouer, ou créer du cont
 - **Client** — connexion, personnages, déplacements
 - **Éditeur** — cartes, couches, enregistrement
 - **Ops** — démarrage, sauvegarde
-- **Référence (dev / ops)** — protocole, actions, CLI
+- **Référence** — API A–Z (Core / Client / …)
 
 ## Pied
 
