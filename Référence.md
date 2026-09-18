@@ -1,23 +1,29 @@
-# Référence
+# Référence / Fonctions
 
-Index **entrées / sorties** des fonctions (protocole, joueur, éditeur, ops).
+Catalogue court des actions du client, de l’éditeur et des ops.  
+Chaque fiche répond : **qu’est-ce que j’entre → qu’est-ce que j’obtiens**.
 
-> Rempli au fil de l’eau. « Absent / prévu » ≠ livré. Source dépôt : `docs/reference/`.
+## Comment lire une fiche
 
-## Domaines
-
-| Domaine | Page |
+| Champ | Signification |
 | --- | --- |
-| Protocole v10 | [[Référence-Protocole]] |
-| Social / trade v11 (prévu) | [[Référence-Social-Trade]] |
-| Actions joueur | [[Référence-Actions-joueur]] |
-| Éditeur | [[Référence-Éditeur]] |
-| Ops / CLI | [[Référence-Ops-CLI]] |
+| Entrées | Données, clic UI, ou prérequis |
+| Sorties | Résultat visible / état / message |
+| Public | Joueur · Auteur · Ops · Dev |
+| Statut | Disponible · En cours Phase 10 · Non livré |
 
-## Modèle de fiche
+> **Bêta** — la fiche suit l’UI. Pas de « prêt » sans preuve.
 
-Chaque fonction : **Nom · Rôle · Entrées · Sorties · Erreurs · Guide · État**.
+## Par public
 
-## Parcours narratifs
+| Public | Page |
+| --- | --- |
+| Joueur | [[Référence-Actions-joueur]] |
+| Auteur | [[Référence-Éditeur]] |
+| Ops | [[Référence-Ops-CLI]] |
+| Dev — protocole v10 | [[Référence-Protocole]] |
+| Dev — social/trade v11 | [[Référence-Social-Trade]] |
 
-- [[Joueur]] · [[Auteur]] · [[Ops]] · [[Bugs]]
+## Voir aussi
+
+[[Home]] · [[Joueur]] · [[Auteur]] · [[Ops]] · [[Bugs]]
