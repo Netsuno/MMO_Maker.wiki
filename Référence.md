@@ -1,20 +1,22 @@
-# Référence (API)
+# Référence
 
-Fonctions du code, style **signature + entrées/sorties typées**, classées A–Z par sous-projet.
+Fonctions documentées : `nom(args)` · entrées/sorties typées.  
+Classement **par sous-projet**, puis **A–Z**.
 
-Tip inventaire : `6fe5bd97` (PR #8).
+> Au fil de l’eau. Tip inventaire : `6fe5bd97`.
 
-## Sous-projets
+## Sous-projets (assemblies)
 
-| Sous-projet | Page |
-| --- | --- |
-| Frog.Core | [[Référence-Frog-Core]] |
-| Frog.Client | [[Référence-Frog-Client]] |
-| Frog.Client UI | [[Référence-Frog-Client-UI]] |
-| Frog.Server | *(à venir)* |
-| Frog.Editor | *(à venir)* |
-| PostgreSQL | *(à venir)* |
+| Sous-projet | Page | Contenu (1 ligne) |
+| --- | --- | --- |
+| Client | [[Référence-Client]] | `FrogGameClient` Send*/Connect* |
+| Server | [[Référence-Server]] | Handlers *(à venir)* |
+| Editor | [[Référence-Editor]] | Publish *(à venir)* |
+| Core | [[Référence-Core]] | Formules / codecs partagés |
+| PostgreSQL | [[Référence-PostgreSQL]] | Repos / SQL *(à venir)* |
 
-Gabarit : `### nom` · Signature · Entrées · Sorties.
+## Comment lire
 
-Anciennes pages protocole narratif : remplacées par ce modèle (Marc).
+1. Ouvrir le sous-projet  
+2. Signature  
+3. Entrées / Sorties
