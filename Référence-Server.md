@@ -2,14 +2,14 @@
 
 ← [[Référence]]
 
-Fonctions Server, A–Z (1 fichier / fonction). Tip : `6fe5bd97`.
+Fonctions Server, A–Z (1 fichier / fonction). Tip : `ea116afa`.
 
 ## Index
 
 | Fonction | Signature | Une ligne |
 | --- | --- | --- |
 | [isblocked](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/reference/server/isblocked.md) | `isblocked(mapId, x, y)` | Tuile bloquante ? |
-| [loadpublishedworld](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/reference/server/loadpublishedworld.md) | `loadpublishedworld(…)` | Charge le monde publié |
+| [loadpublishedworld](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/reference/server/loadpublishedworld.md) | `loadpublishedworld(maps, catalog)` | Charge le monde publié |
 | [moderationexecuteasync](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/reference/server/moderationexecuteasync.md) | `moderationexecuteasync(actorAccountId, action, targetUsername, reason)` | Mute/kick/ban |
 | [registeraccountasync](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/reference/server/registeraccountasync.md) | `registeraccountasync(username, password)` | Crée un compte |
 | [registerreconnectfailure](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/reference/server/registerreconnectfailure.md) | `registerreconnectfailure(rateLimitKey)` | Échec reconnect (rate) |

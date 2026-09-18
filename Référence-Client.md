@@ -20,7 +20,7 @@ Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip : `6fe5bd97`.
 | [sendmeleeattackasync](#sendmeleeattackasync) | `sendmeleeattackasync(targetUsername)` | Attaque mêlée |
 | [sendpositionsyncasync](#sendpositionsyncasync) | `sendpositionsyncasync(pixelCenterX, pixelCenterY)` | Sync position pixel |
 | [sendquestturninasync](#sendquestturninasync) | `sendquestturninasync(questId)` | Rend une quête |
-| [sendsocialasync](#sendsocialasync) | `sendsocialasync(…)` | Enveloppe sociale 80 |
+| [sendsocialasync](#sendsocialasync) | `sendsocialasync(kind, action, requestId, extra)` | Enveloppe sociale 80 |
 | [sendspellcastasync](#sendspellcastasync) | `sendspellcastasync(spellId, targetName)` | Lance un sort |
 
 UI boutons : [guides/UI-CLIENT-MainShell.md](../../progress/phase-10-beta-release/guides/UI-CLIENT-MainShell.md).
