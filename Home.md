@@ -19,6 +19,7 @@ Documentation pour la **bêta**. Choisis ton parcours : jouer, ou créer du cont
 - **Client** — connexion, personnages, déplacements
 - **Éditeur** — cartes, couches, enregistrement
 - **Ops** — démarrage, sauvegarde (référence technique)
+- **[[Référence]]** — opcodes, actions, éditeur, CLI (entrées/sorties)
 
 ## Pied
 
