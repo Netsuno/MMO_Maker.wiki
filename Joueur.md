@@ -26,3 +26,7 @@ Périmètre : [BETA_SCOPE.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/p
 3. Ne jamais coller un mot de passe de base de données ou un jeton dans un ticket / chat public.
 
 Retour : [[Home]]
+
+## Guide versionné (dépôt)
+
+Brouillon en cours d’intégration sur PR #8 : `docs/progress/phase-10-beta-release/guides/` (PLAYER_QUICKSTART, CREATOR_QUICKSTART, OPERATIONS, BETA_TEST_PLAN, BUG_REPORT_TEMPLATE). Toujours **BROUILLON** — pas une procédure livrée.

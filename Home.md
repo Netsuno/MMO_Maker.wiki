@@ -18,6 +18,11 @@ Aucun « READY » / gate Phase 10 n’est revendiqué ici tant qu’Orchestrator
 - [[Ops]] — serveur, PostgreSQL, sauvegarde / restauration (référence Phase 9 + extensions Phase 10)
 - [[Bugs]] — comment signaler un problème pendant la bêta
 
+
+## Guide versionné (dépôt)
+
+Brouillon en cours d’intégration sur PR #8 : `docs/progress/phase-10-beta-release/guides/` (PLAYER_QUICKSTART, CREATOR_QUICKSTART, OPERATIONS, BETA_TEST_PLAN, BUG_REPORT_TEMPLATE). Toujours **BROUILLON** — pas une procédure livrée.
+
 ## Liens dépôt utiles
 
 - [STATUS.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/STATUS.md) — journal actif

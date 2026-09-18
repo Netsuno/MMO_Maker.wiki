@@ -24,3 +24,7 @@
 P10-7 : ops / restore (sanctions, procédures bêta). P10-8 : charge 25×60. P10-9 : guides de sortie + plan de test.
 
 Retour : [[Home]]
+
+## Guide versionné (dépôt)
+
+Brouillon en cours d’intégration sur PR #8 : `docs/progress/phase-10-beta-release/guides/` (PLAYER_QUICKSTART, CREATOR_QUICKSTART, OPERATIONS, BETA_TEST_PLAN, BUG_REPORT_TEMPLATE). Toujours **BROUILLON** — pas une procédure livrée.

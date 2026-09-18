@@ -21,3 +21,7 @@ L’overlay éditeur (`appsettings.Local.json`, gitignoré) est un **accès mond
 Le contenu **final** du jeu (cartes définitives, dialogues, quêtes de sortie) reste la création de Marc ; la Phase 10 livre les outils + un monde de démonstration temporaire pour la recette.
 
 Retour : [[Home]]
+
+## Guide versionné (dépôt)
+
+Brouillon en cours d’intégration sur PR #8 : `docs/progress/phase-10-beta-release/guides/` (PLAYER_QUICKSTART, CREATOR_QUICKSTART, OPERATIONS, BETA_TEST_PLAN, BUG_REPORT_TEMPLATE). Toujours **BROUILLON** — pas une procédure livrée.

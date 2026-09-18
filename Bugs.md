@@ -41,3 +41,7 @@ Captures / logs (expurgés) :
 Suivre le canal indiqué par l’opérateur de la bêta (issue GitHub privée, formulaire, ou fil dédié). Ne pas publier de logs complets sur un forum public.
 
 Retour : [[Home]]
+
+## Guide versionné (dépôt)
+
+Brouillon en cours d’intégration sur PR #8 : `docs/progress/phase-10-beta-release/guides/` (PLAYER_QUICKSTART, CREATOR_QUICKSTART, OPERATIONS, BETA_TEST_PLAN, BUG_REPORT_TEMPLATE). Toujours **BROUILLON** — pas une procédure livrée.
