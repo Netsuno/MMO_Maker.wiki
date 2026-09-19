@@ -2,7 +2,7 @@
 
 Miroir léger des guides versionnés sur PR [#8](https://github.com/Netsuno/MMO_Maker/pull/8) (`cursor/phase10-beta-release`). Source de vérité = `docs/` dans le dépôt.
 
-> **Bêta — P10-9 docs candidate** (tip `f58ec7b`, 2026-09-19). Aucune sortie « prête » n’est annoncée ici. Phrase de gate **non écrite** (Orchestrator uniquement, après CI du tip exact).
+> **Bêta — P10-9 docs candidate** (tip `853776e0`, 2026-09-19). Aucune sortie « prête » n’est annoncée ici. Phrase de gate **non écrite** (Orchestrator uniquement, après CI du tip exact).
 
 | Je veux jouer | Je veux créer |
 | --- | --- |
@@ -19,13 +19,13 @@ Miroir léger des guides versionnés sur PR [#8](https://github.com/Netsuno/MMO_
 
 | Signal | État (tip docs) |
 | --- | --- |
-| P10-8 25×60 machine dédiée | **accepted by owner Netsun on 2026-09-19** — non rejouée dans la PR ; **pas** de métriques inventées ; harness CI = **5 s** / in-memory **45 s** seulement |
-| P10-4 recette 2 PCs (WAN / éditeur distant / stabilité) | **accepted by owner Netsun on 2026-09-19** — non rejouée dans la PR |
+| P10-8 25×60 machine dédiée | **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.** — **pas** de métriques inventées ; harness CI = **5 s** / in-memory **45 s** seulement |
+| P10-4 recette 2 PCs (WAN / éditeur distant / stabilité) | **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.** |
+| Menu Playtest WinForms manuel (PC Windows local) | **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.** — CI Windows = `--smoke-launch` seulement |
 | Harness charge CI | hosted packaged+PG **5 s** (`mandateDurationMet=false`) |
-| Playtest GUI WinForms | *not proven on Linux agents* (hors gate ; mandat = Windows 11 x64) |
 | Phrase de gate | **non écrite** |
 
-BETA_TEST_PLAN rétablit explicitement que les **étapes 2, 5 (WAN), 9 (éditeur distant) et 12 exigent 2 machines physiques**. Elles restent **closes par acceptation propriétaire de Netsun le 2026-09-19**, pas par replay agent.
+BETA_TEST_PLAN : **Deux machines physiques sont obligatoires pour les étapes 2, 5 (WAN), 9 (éditeur livré → joueur distant), 12.** Un agent Linux unique ne peut pas les cocher. **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.**
 
 ## Guides versionnés (PR #8)
 
@@ -39,4 +39,4 @@ BETA_TEST_PLAN rétablit explicitement que les **étapes 2, 5 (WAN), 9 (éditeur
 
 - Journal : [docs/STATUS.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/STATUS.md)
 - Lots P10 : [STATUS](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/STATUS.md) · [KNOWN_ISSUES](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/KNOWN_ISSUES.md) · [LOAD_REPORT](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/LOAD_REPORT.md)
-- Tip wiki aligné sur tip docs : `f58ec7b830c2e066e16e1e31dacc3f2773367f3b`
+- Tip wiki aligné sur tip docs : `853776e0d75312458e47200cd5fa797ea96fd8f0`

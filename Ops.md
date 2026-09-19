@@ -2,7 +2,7 @@
 
 Pour qui **lance** le stack bêta — pas le joueur casual.
 
-Guide versionné : [OPERATIONS.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/OPERATIONS.md) (tip `f58ec7b`).
+Guide versionné : [OPERATIONS.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/OPERATIONS.md) (tip `853776e0`).
 
 ## Références
 
@@ -28,13 +28,13 @@ Guide versionné : [OPERATIONS.md](https://github.com/Netsuno/MMO_Maker/blob/cur
 | --- | --- | --- |
 | `ci` | 5 s | CI hosted packaged+PG |
 | `cloud` | 45 s | Script documenté |
-| `dedicated` | 3600 s | **accepted by owner Netsun on 2026-09-19** — **pas** un job CI ; **pas** de métriques inventées ici |
+| `dedicated` | 3600 s | **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.** — **pas** un job CI ; **pas** de métriques inventées ici |
 
 ## Limites honnêtes (après 2026-09-19)
 
-- Client / éditeur GUI : *not proven on Linux agents* (hors gate).
+- Menu Playtest WinForms manuel : **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.** CI Windows = `--smoke-launch` seulement.
 - Chiffrement dumps / rétention 7 / drain maintenance : incomplets, **non bloqueurs gate**.
-- Recette 2 PCs : **accepted by owner Netsun on 2026-09-19** (non rejouée dans la PR). **Deux machines physiques sont obligatoires** pour les étapes **2, 5 (WAN), 9 (éditeur distant) et 12** ; elles sont closes par cette acceptation, pas par replay agent.
+- Recette 2 PCs : **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.** **Deux machines physiques sont obligatoires** pour les étapes **2, 5 (WAN), 9 (éditeur distant) et 12** ; closes par cette acceptation, pas par replay agent.
 
 ## Et après ?
 

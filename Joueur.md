@@ -2,13 +2,13 @@
 
 À la fin du quickstart, tu es connecté, tu as un personnage, et tu peux te déplacer, chatter, grouper et échanger.
 
-Guide versionné : [PLAYER_QUICKSTART.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/PLAYER_QUICKSTART.md) (tip `f58ec7b`).
+Guide versionné : [PLAYER_QUICKSTART.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/PLAYER_QUICKSTART.md) (tip `853776e0`).
 
-Client = **Windows 11 x64**. Playtest GUI *not proven on Linux agents* (hors gate).
+Client = **Windows 11 x64**. Playtest GUI manuel : **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.**
 
 **Bêta fermée :** compte **provisionné** (pas d’inscription ouverte). Jamais un mot de passe base de données.
 
-> Recette 2 PCs : **accepted by owner Netsun on 2026-09-19** (non rejouée dans la PR). Smoke `--smoke-launch` Windows = démarrage du shell, **pas** une partie.
+> Smoke `--smoke-launch` Windows CI = démarrage du shell, **pas** une partie. Recette 2 PCs : **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.** (non rejouée dans cette PR).
 
 ## Prérequis
 
