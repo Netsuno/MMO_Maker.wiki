@@ -1,23 +1,40 @@
 # Joueur
 
-À la fin du quickstart, tu es en carte et tu peux te déplacer.
+À la fin du quickstart, tu es connecté, tu as un personnage, et tu peux te déplacer, chatter, grouper et échanger.
 
-Guide versionné (brouillon) : `docs/progress/phase-10-beta-release/guides/PLAYER_QUICKSTART.md` sur PR #8.
+Guide versionné : [PLAYER_QUICKSTART.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/PLAYER_QUICKSTART.md) (tip `ac5e2a5`).
 
-## Par où commencer
+Client = **Windows 11 x64**. Playtest GUI *not proven on Linux agents* (hors gate).
 
-1. Attends le **build client** et les identifiants de l’opérateur.
-2. Suis le quickstart joueur (3 étapes : lancer → perso → carte).
-3. Un blocage ? [[Bugs]]
+**Bêta fermée :** compte **provisionné** (pas d’inscription ouverte). Jamais un mot de passe base de données.
+
+> Recette 2 PCs : **accepted by owner Marc Giroux on 2026-09-19** (non rejouée dans la PR). Smoke `--smoke-launch` Windows = démarrage du shell, **pas** une partie.
+
+## Prérequis
+
+- Archive `client-win-x64.zip` (protocole **v11**, même génération que le serveur)
+- Identifiants envoyés par l’opérateur
+- Adresse / port (et consigne TLS si fournie)
+
+## Parcours (résumé)
+
+1. Dézipper **hors** dépôt git → `Frog.Client.exe` (SmartScreen possible : binaire non signé).
+2. Adresse + port → **Connecter** → **Login** (compte provisionné).
+3. **Liste / Créer perso** → **Entrer dans le jeu**.
+4. Déplacement AZERTY ZQSD+E ou QWERTY WASD+E (rebind dans **Options**). **F1** = Aide.
+5. Chat : Global / Map / Whisper / Party / Guild. Slash `/party` `/guild` `/friend` `/block` `/trade`.
+
+Un redémarrage serveur **dissout les groupes**. Guildes / amis / blocages survivent.
 
 ## Tu es prêt si…
 
 - [ ] Personnage visible sur la carte
 - [ ] Déplacement OK
 - [ ] Chat ouvrable
+- [ ] Aide (F1) et Options s’ouvrent
 
 ## Et après ?
 
-- [[Home]]
-- [[Bugs]]
+- [[Bugs]] — modèle sans secret
 - [KNOWN_ISSUES](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/KNOWN_ISSUES.md)
+- [[Home]]

@@ -1,22 +1,40 @@
 # Auteur
 
-À la fin du quickstart, tu as une petite carte peinte et enregistrée.
+À la fin du quickstart, tu as une carte enregistrée, publiée, et un joueur du même build peut la voir.
 
-Guide versionné (brouillon) : `docs/progress/phase-10-beta-release/guides/CREATOR_QUICKSTART.md` sur PR #8.
+Guide versionné : [CREATOR_QUICKSTART.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/CREATOR_QUICKSTART.md) (tip `ac5e2a5`).
 
-## Par où commencer
+Éditeur = **Windows 11 x64**. Menu Playtest WinForms *not proven on Linux agents* (hors gate).
 
-1. Ouvre l’éditeur (build fourni).
-2. Nouvelle carte → peindre le sol → enregistrer.
-3. Ne partage jamais l’accès monde aux joueurs.
+Accès monde **protégé** — jamais le secret PostgreSQL aux joueurs.
+
+> Recette éditeur distant 2 PCs : **accepted by owner Marc Giroux on 2026-09-19** (non rejouée dans la PR). Deadlock d’ouverture carte (`LoadPlacementsForMap`) **corrigé**.
+
+## Prérequis
+
+- Archive `editor-win-x64.zip` (protocole **v11**)
+- Layouts frères recommandés : `../client-win-x64`, `../server-win-x64`
+- Accès workspace / publication fourni par l’opérateur
+
+## Parcours (résumé)
+
+1. Dézipper hors git → `Frog.Editor.exe`.
+2. **Fichier** → **Nouvelle carte** → peindre sol / collisions / warps / NPC via formulaires (pas de JSON/SQL obligatoire).
+3. **Enregistrer**, fermer, rouvrir.
+4. Publier vers PostgreSQL (`SaveAsync` / `Intent=Publish`). Masquer toute chaîne de connexion.
+5. Playtest : Hello zip + READY headless **prouvés CI** ; menu Playtest GUI Linux **non**.
+
+Le monde démo (3 cartes) est une **fixture**, pas ton contenu final.
 
 ## Tu es prêt si…
 
-- [ ] Carte nommée dans le projet
-- [ ] Tuiles visibles
-- [ ] Rechargement OK
+- [ ] Carte nommée s’ouvre après fermeture
+- [ ] Tuiles peintes
+- [ ] Publish sans éditer SQL / JSON à la main
+- [ ] Un client du même build voit le contenu publié
 
 ## Et après ?
 
-- [[Home]]
 - [[Ops]] (publication / monde — opérateur)
+- [BETA_TEST_PLAN](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/BETA_TEST_PLAN.md)
+- [[Home]]
