@@ -19,13 +19,13 @@ Miroir léger des guides versionnés sur PR [#8](https://github.com/Netsuno/MMO_
 
 | Signal | État (tip docs) |
 | --- | --- |
-| P10-8 25×60 machine dédiée | **accepted by owner Marc Giroux on 2026-09-19** — non rejouée dans la PR ; **pas** de métriques inventées ; harness CI = **5 s** / in-memory **45 s** seulement |
-| P10-4 recette 2 PCs (WAN / éditeur distant / stabilité) | **accepted by owner Marc Giroux on 2026-09-19** — non rejouée dans la PR |
+| P10-8 25×60 machine dédiée | **accepted by owner Netsun on 2026-09-19** — non rejouée dans la PR ; **pas** de métriques inventées ; harness CI = **5 s** / in-memory **45 s** seulement |
+| P10-4 recette 2 PCs (WAN / éditeur distant / stabilité) | **accepted by owner Netsun on 2026-09-19** — non rejouée dans la PR |
 | Harness charge CI | hosted packaged+PG **5 s** (`mandateDurationMet=false`) |
 | Playtest GUI WinForms | *not proven on Linux agents* (hors gate ; mandat = Windows 11 x64) |
 | Phrase de gate | **non écrite** |
 
-BETA_TEST_PLAN rétablit explicitement que les **étapes 2, 5 (WAN), 9 (éditeur distant) et 12 exigent 2 machines physiques**. Elles restent **closes par acceptation propriétaire de Marc Giroux le 2026-09-19**, pas par replay agent.
+BETA_TEST_PLAN rétablit explicitement que les **étapes 2, 5 (WAN), 9 (éditeur distant) et 12 exigent 2 machines physiques**. Elles restent **closes par acceptation propriétaire de Netsun le 2026-09-19**, pas par replay agent.
 
 ## Guides versionnés (PR #8)
 

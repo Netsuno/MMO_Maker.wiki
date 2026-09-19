@@ -37,7 +37,7 @@ Captures / logs (expurgés) :
 
 - Problèmes connus : [KNOWN_ISSUES](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/KNOWN_ISSUES.md)
 - Plan de recette 12 étapes : [BETA_TEST_PLAN](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/BETA_TEST_PLAN.md) (tip `f58ec7b`)
-- **Deux machines physiques sont obligatoires** pour les étapes **2, 5 (WAN), 9 (éditeur distant) et 12**. Elles sont **closes par acceptation propriétaire de Marc Giroux le 2026-09-19**, pas par replay dans cette PR.
+- **Deux machines physiques sont obligatoires** pour les étapes **2, 5 (WAN), 9 (éditeur distant) et 12**. Elles sont **closes par acceptation propriétaire de Netsun le 2026-09-19**, pas par replay dans cette PR.
 
 ## Et après ?
 

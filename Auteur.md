@@ -8,7 +8,7 @@ Guide versionné : [CREATOR_QUICKSTART.md](https://github.com/Netsuno/MMO_Maker/
 
 Accès monde **protégé** — jamais le secret PostgreSQL aux joueurs.
 
-> Recette éditeur distant 2 PCs : **accepted by owner Marc Giroux on 2026-09-19** (non rejouée dans la PR). Deadlock d’ouverture carte (`LoadPlacementsForMap`) **corrigé**.
+> Recette éditeur distant 2 PCs : **accepted by owner Netsun on 2026-09-19** (non rejouée dans la PR). Deadlock d’ouverture carte (`LoadPlacementsForMap`) **corrigé**.
 
 ## Prérequis
 

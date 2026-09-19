@@ -8,7 +8,7 @@ Client = **Windows 11 x64**. Playtest GUI *not proven on Linux agents* (hors gat
 
 **Bêta fermée :** compte **provisionné** (pas d’inscription ouverte). Jamais un mot de passe base de données.
 
-> Recette 2 PCs : **accepted by owner Marc Giroux on 2026-09-19** (non rejouée dans la PR). Smoke `--smoke-launch` Windows = démarrage du shell, **pas** une partie.
+> Recette 2 PCs : **accepted by owner Netsun on 2026-09-19** (non rejouée dans la PR). Smoke `--smoke-launch` Windows = démarrage du shell, **pas** une partie.
 
 ## Prérequis
 
