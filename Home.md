@@ -2,7 +2,7 @@
 
 Miroir léger des guides versionnés sur PR [#8](https://github.com/Netsuno/MMO_Maker/pull/8) (`cursor/phase10-beta-release`). Source de vérité = `docs/` dans le dépôt.
 
-> **Bêta — P10-9 docs candidate** (tip `ac5e2a5`, 2026-09-19). Aucune sortie « prête » n’est annoncée ici. Phrase de gate **non écrite** (Orchestrator uniquement, après CI du tip exact).
+> **Bêta — P10-9 docs candidate** (tip `f58ec7b`, 2026-09-19). Aucune sortie « prête » n’est annoncée ici. Phrase de gate **non écrite** (Orchestrator uniquement, après CI du tip exact).
 
 | Je veux jouer | Je veux créer |
 | --- | --- |
@@ -25,6 +25,8 @@ Miroir léger des guides versionnés sur PR [#8](https://github.com/Netsuno/MMO_
 | Playtest GUI WinForms | *not proven on Linux agents* (hors gate ; mandat = Windows 11 x64) |
 | Phrase de gate | **non écrite** |
 
+BETA_TEST_PLAN rétablit explicitement que les **étapes 2, 5 (WAN), 9 (éditeur distant) et 12 exigent 2 machines physiques**. Elles restent **closes par acceptation propriétaire de Marc Giroux le 2026-09-19**, pas par replay agent.
+
 ## Guides versionnés (PR #8)
 
 - [PLAYER_QUICKSTART](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/PLAYER_QUICKSTART.md)
@@ -37,4 +39,4 @@ Miroir léger des guides versionnés sur PR [#8](https://github.com/Netsuno/MMO_
 
 - Journal : [docs/STATUS.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/STATUS.md)
 - Lots P10 : [STATUS](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/STATUS.md) · [KNOWN_ISSUES](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/KNOWN_ISSUES.md) · [LOAD_REPORT](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/LOAD_REPORT.md)
-- Tip wiki aligné sur tip docs : `ac5e2a53809efbefe897a4b1cbd0c8f478a5ce0e`
+- Tip wiki aligné sur tip docs : `f58ec7b830c2e066e16e1e31dacc3f2773367f3b`

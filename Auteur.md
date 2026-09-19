@@ -2,7 +2,7 @@
 
 À la fin du quickstart, tu as une carte enregistrée, publiée, et un joueur du même build peut la voir.
 
-Guide versionné : [CREATOR_QUICKSTART.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/CREATOR_QUICKSTART.md) (tip `ac5e2a5`).
+Guide versionné : [CREATOR_QUICKSTART.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/CREATOR_QUICKSTART.md) (tip `f58ec7b`).
 
 Éditeur = **Windows 11 x64**. Menu Playtest WinForms *not proven on Linux agents* (hors gate).
 

@@ -2,7 +2,7 @@
 
 Pour qui **lance** le stack bêta — pas le joueur casual.
 
-Guide versionné : [OPERATIONS.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/OPERATIONS.md) (tip `ac5e2a5`).
+Guide versionné : [OPERATIONS.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/OPERATIONS.md) (tip `f58ec7b`).
 
 ## Références
 
@@ -34,7 +34,7 @@ Guide versionné : [OPERATIONS.md](https://github.com/Netsuno/MMO_Maker/blob/cur
 
 - Client / éditeur GUI : *not proven on Linux agents* (hors gate).
 - Chiffrement dumps / rétention 7 / drain maintenance : incomplets, **non bloqueurs gate**.
-- Recette 2 PCs : **accepted by owner** (non rejouée dans la PR).
+- Recette 2 PCs : **accepted by owner Marc Giroux on 2026-09-19** (non rejouée dans la PR). **Deux machines physiques sont obligatoires** pour les étapes **2, 5 (WAN), 9 (éditeur distant) et 12** ; elles sont closes par cette acceptation, pas par replay agent.
 
 ## Et après ?
 

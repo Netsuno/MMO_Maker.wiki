@@ -2,7 +2,7 @@
 
 À la fin du quickstart, tu es connecté, tu as un personnage, et tu peux te déplacer, chatter, grouper et échanger.
 
-Guide versionné : [PLAYER_QUICKSTART.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/PLAYER_QUICKSTART.md) (tip `ac5e2a5`).
+Guide versionné : [PLAYER_QUICKSTART.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/PLAYER_QUICKSTART.md) (tip `f58ec7b`).
 
 Client = **Windows 11 x64**. Playtest GUI *not proven on Linux agents* (hors gate).
 

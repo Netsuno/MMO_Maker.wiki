@@ -1,6 +1,6 @@
 # Bugs
 
-Remplis le modèle versionné : [BUG_REPORT_TEMPLATE.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/BUG_REPORT_TEMPLATE.md) (tip `ac5e2a5`).
+Remplis le modèle versionné : [BUG_REPORT_TEMPLATE.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/BUG_REPORT_TEMPLATE.md) (tip `f58ec7b`).
 
 Version / build : badge client `v10.3.0` + SHA indiqué par l’opérateur (protocole **v11**). Canal = celui de l’opérateur.
 
@@ -36,7 +36,8 @@ Captures / logs (expurgés) :
 ## Contexte P10-9
 
 - Problèmes connus : [KNOWN_ISSUES](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/KNOWN_ISSUES.md)
-- Plan de recette 12 étapes : [BETA_TEST_PLAN](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/BETA_TEST_PLAN.md)
+- Plan de recette 12 étapes : [BETA_TEST_PLAN](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/BETA_TEST_PLAN.md) (tip `f58ec7b`)
+- **Deux machines physiques sont obligatoires** pour les étapes **2, 5 (WAN), 9 (éditeur distant) et 12**. Elles sont **closes par acceptation propriétaire de Marc Giroux le 2026-09-19**, pas par replay dans cette PR.
 
 ## Et après ?
 

@@ -3,7 +3,7 @@
 Fonctions documentées : `nom(args)` · entrées/sorties typées.  
 Classement **par sous-projet**, puis **A–Z**.
 
-> Au fil de l’eau. Absent / prévu ≠ livré. Tip inventaire historique : `ea116afa`. Alignement P10-9 (2026-09-19, tip docs `ac5e2a5`) : protocole **v11**, TLS `SslStream` (P10-5), social/trade opcodes 80–86. Pas une réécriture API massique dans ce sync.
+> Au fil de l’eau. Absent / prévu ≠ livré. Tip inventaire historique : `ea116afa`. Alignement P10-9 (2026-09-19, tip docs `f58ec7b`) : protocole **v11**, TLS `SslStream` (P10-5), social/trade opcodes 80–86. Pas une réécriture API massique dans ce sync.
 
 ## Sous-projets (assemblies)
 
