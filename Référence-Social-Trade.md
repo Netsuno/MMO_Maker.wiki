@@ -4,7 +4,7 @@
 
 Source gel : [`SOCIAL_PROTOCOL_FREEZE.md`](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-10-beta-release/SOCIAL_PROTOCOL_FREEZE.md).
 
-> **Catch-up tip `d6e59759`.** Opcodes **80–83** livrés + **HUD Amis / Groupe / Guilde** (#27, merge `399ece9`). `FrogWireProtocol.Version = 11`.
+> **Catch-up tip `d6e59759`.** Opcodes **80–83** livrés + HUD #27. **87–89** / **90–92** = échafaudage (#32/#33), pas gameplay. `FrogWireProtocol.Version = 11`.
 
 ## Demande sociale (80)
 
@@ -49,3 +49,23 @@ Source gel : [`SOCIAL_PROTOCOL_FREEZE.md`](https://github.com/Netsuno/MMO_Maker/
 | **État** | Filaire présent ; doc UI trade **hors périmètre** de ce catch-up |
 
 Boutique / banque ≠ trade.
+
+## Économie hub (87–89) — scaffolding #32
+
+Hors gel social 80–86. Multiplex Auction / Mail / GuildBank ; action MVP **Query** seulement. Onglets **Courrier / HdV / Coffre** sous Social. Listes vides (coffre : 8 slots vides si guilde). **Pas** buy / send / deposit ; **pas** PostgreSQL.
+
+| | |
+| --- | --- |
+| **Client** | `SendEconomyHubAsync` → `ClientEconomyHub` |
+| **Serveur** | `EconomyHubService.ExecuteAsync` |
+| **État** | Scaffolding only |
+
+## Instance hub (90–92) — scaffolding #33
+
+Dungeon / Raid ; Query / Enter / Leave. Onglet **Instance**. Catalogue fixe Ruines du Marais / Crypte du Roi. In-memory ; **pas** `map_instance`.
+
+| | |
+| --- | --- |
+| **Client** | `SendInstanceHubAsync` → `ClientInstanceHub` |
+| **Serveur** | `InstanceHubService.Execute` |
+| **État** | Scaffolding only |

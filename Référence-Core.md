@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Fonctions Core, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (#27 Social · #28 Audio · #30 Weather · #31 launcher stub).
+Fonctions Core, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (#27 · #28 · #30 · #31 · #32 Economy · #33 Instance · #29 MovementFluidity).
 
 ## Index
 
@@ -59,6 +59,27 @@ Fiches box : `docs/reference/core/audiomixer-*.md`.
 | tryparsetargetguid / accepttarget | helpers champ Guid | Saisie HUD |
 
 Aussi : `socialwirebuildrequest` / `socialwiretryparserequest` (ci-dessous). Wire version = **11** (weather trailer 74 additif ; pas de bump).
+
+## EconomyHub / InstanceHub (#32 / #33 scaffolding)
+
+| Groupe | Une ligne |
+| --- | --- |
+| EconomyHubWire / ClientEconomyHub | Codec 87–89 + état client Query-only |
+| InstanceHubWire / ClientInstanceHub | Codec 90–92 + état client |
+| DungeonCatalog | Ruines du Marais / Crypte du Roi |
+| ProceduralDungeonGenerator | Stub seedé 2–4 salles (**pas** un moteur procgen) |
+
+Fiches box : `docs/reference/core/economyhubwire.md`, `clienteconomyhub.md`, `instancehubwire.md`, `clientinstancehub.md`, `dungeoncatalog.md`, `proceduraldungeongenerator.md`.
+
+## MovementFluidity (#29) — Référence only
+
+| Groupe | Une ligne |
+| --- | --- |
+| MovementFluidity | Cap visual dt 48 ms, reject stale local ack — **MEASURE-BASELINE before-only** (pas de métriques after inventées) |
+| MapViewportCamera.DampFocus | Camera expo 16/s |
+
+**Pas** de page guide joueur / wiki Joueur « fluidité ». Fiches box : `movementfluidity.md`, `mapviewportcamera-dampfocus.md`.
+
 
 
 ---

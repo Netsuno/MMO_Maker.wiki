@@ -4,7 +4,7 @@ Miroir léger des guides versionnés sur PR [#8](https://github.com/Netsuno/MMO_
 
 > **Bêta — P10-9 docs candidate** (tip docs historique `853776e0` ; catch-up courant `d6e59759`, 2026-09-19). Aucune sortie « prête » n’est annoncée ici. Phrase de gate **non écrite** (Orchestrator uniquement, après CI du tip exact).
 
-> **Catch-up docs batch 2 (tip `d6e59759`)** — #27 Social · #28 Audio (Options Son) · #30 Weather (F8, opcode 74 trailer) · #31 Maintenance flags + **launcher stub**. Aucune phrase READY / gate ici.
+> **Catch-up docs batch 3 (tip `d6e59759`)** — #32 Auction/mail/guild bank (**scaffolding Query-only**) · #33 Dungeons/instances (**scaffolding in-memory**) · #29 Movement fluidity (**Référence-Core only**, MEASURE-BASELINE before-only). Batch 2 reste : #27 Social · #28 Audio · #30 Weather · #31 Maintenance. Aucune phrase READY / gate ici.
 
 | Je veux jouer | Je veux créer |
 | --- | --- |

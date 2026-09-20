@@ -24,7 +24,8 @@
 | 78–79 | Modération | Disponible |
 | 80–83 | Social | **Livré** (+ HUD #27) — [[Référence-Social-Trade]] |
 | 84–86 | Trade | Filaire présent ; doc UI trade hors catch-up #27 — [[Référence-Social-Trade]] |
-| (échafaudage tip) | Auction / mail / guild bank (#32), instances (#33) | **Scaffolding only** — pas de doc gameplay complète dans ce lot |
+| 87–89 | EconomyHub Request / Result / Snapshot (#32) | **Scaffolding Query-only** — listes vides ; pas buy/send/deposit ; pas PG |
+| 90–92 | InstanceHub Request / Result / Snapshot (#33) | **Scaffolding in-memory** — catalogue Ruines/Crypte ; Enter/Leave ; pas `map_instance` PG |
 
 ## Hello (1)
 
@@ -127,3 +128,11 @@
 | **Compat** | Parseurs 4-champs ignorent le surplus ; **pas de bump** `FrogWireProtocol.Version` (reste **11**) |
 | **Debug** | F8 client : Auto → Clair → Pluie → Brouillard |
 | **État** | Disponible (#30) |
+
+## EconomyHub (87–89) — scaffolding #32
+
+`EconomyHubRequest` / `Result` / `Snapshot` — **Query-only** (Auction / Mail / GuildBank). Client : `SendEconomyHubAsync`. Serveur : `EconomyHubService.ExecuteAsync` in-memory. UI : onglets Courrier / HdV / Coffre. **Pas** d’économie joueur livrée.
+
+## InstanceHub (90–92) — scaffolding #33
+
+`InstanceHubRequest` / `Result` / `Snapshot` — Query / Enter / Leave (Dungeon / Raid). Client : `SendInstanceHubAsync`. Serveur : `InstanceHubService.Execute` in-memory. Catalogue : Ruines du Marais / Crypte du Roi. **Pas** de donjon persisté.

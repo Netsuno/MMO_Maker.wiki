@@ -2,7 +2,7 @@
 
 À la fin du quickstart, tu es connecté, tu as un personnage, et tu peux te déplacer, chatter, grouper, régler le **Son**, et voir la **météo** (F8).
 
-Guide versionné (brouillon box → commit produit à venir) : tip `d6e59759` — #27 Social · #28 Audio · #30 Weather · #31 Maintenance (ops).
+Guide versionné (brouillon box → commit produit à venir) : tip `d6e59759` — #27 Social · #28 Audio · #30 Weather · #31 Maintenance · **#32/#33 échafaudage** (pas gameplay économie/donjon).
 
 Client = **Windows 11 x64**. Playtest GUI manuel : **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.**
 
@@ -28,6 +28,16 @@ Client = **Windows 11 x64**. Playtest GUI manuel : **Accepted / skipped by owner
 8. **Social HUD (#27)** — dock chat **Amis** / **Groupe** / **Guilde** → overlay Social. Slash `/friend` `/party` `/guild` `/block` secondaires. `/trade` = fenêtre d’échange.
 
 Un redémarrage serveur **dissout les groupes**. Guildes / amis / blocages survivent.
+
+
+## Échafaudage Social — Courrier / HdV / Coffre / Instance
+
+Sur tip `d6e59759`, le même overlay **Social** montre aussi :
+
+- **Courrier / HdV / Coffre** (#32) — **Query-only**, listes **vides** (coffre : 8 slots vides si guilde). **Pas** d’achat, d’envoi de courrier, ni de dépôt/retrait.
+- **Instance** (#33) — catalogue **Ruines du Marais** / **Crypte du Roi** ; Entrer / Quitter **in-memory**. **Pas** de carte `map_instance` persistée.
+
+Ce n’est **pas** du gameplay économie ou donjon livré. Ne pas cocher comme features joueur complètes.
 
 ## Tu es prêt si…
 

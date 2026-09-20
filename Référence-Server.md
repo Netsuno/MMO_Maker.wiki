@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Fonctions Server, A–Z (1 fichier / fonction). Tip miroir : `d6e59759` (#31 MaintenanceService).
+Fonctions Server, A–Z (1 fichier / fonction). Tip miroir : `d6e59759` (#31 · #32 EconomyHubService · #33 InstanceHubService).
 
 ## Index
 
@@ -26,3 +26,12 @@ Fonctions Server, A–Z (1 fichier / fonction). Tip miroir : `d6e59759` (#31 Mai
 
 
 > Fiches détaillées : dossier `docs/reference/server/` (1 fichier / fonction) sur PR #8.
+
+## EconomyHub / InstanceHub (scaffolding)
+
+| Fonction | Signature | Une ligne |
+| --- | --- | --- |
+| economyhubservice-executeasync | `executeasync(session, kind, action, requestId, extra, ct)` | Query-only in-memory (#32) |
+| instancehubservice-execute | `execute(session, kind, action, requestId, extra)` | Query/Enter/Leave in-memory (#33) |
+
+**Honnêteté :** pas de PG auction/mail/guild_bank / map_instance.

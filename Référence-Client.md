@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (#27 · #28 SoundService · #30 ApplyWeather).
+Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (#27 · #28 · #30 · #32 EconomyHub · #33 InstanceHub).
 
 ## Index
 
@@ -21,14 +21,25 @@ Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (#
 | [sendpositionsyncasync](#sendpositionsyncasync) | `sendpositionsyncasync(pixelCenterX, pixelCenterY)` | Sync position pixel |
 | [sendquestturninasync](#sendquestturninasync) | `sendquestturninasync(questId)` | Rend une quête |
 | [sendsocialasync](#sendsocialasync) | `sendsocialasync(kind, action, requestId, extra)` | Enveloppe sociale 80 |
+| sendeconomyhubasync | `sendeconomyhubasync(kind, action, requestId, extra)` | Opcode 87 Query-only (#32 scaffolding) |
+| sendinstancehubasync | `sendinstancehubasync(kind, action, requestId, extra)` | Opcode 90 (#33 scaffolding) |
 | [sendspellcastasync](#sendspellcastasync) | `sendspellcastasync(spellId, targetName)` | Lance un sort |
 | playuiclick / syncmusic / apply / applyweather | `SoundService.*` | Son MVP + gate météo |
 
-UI boutons : MainShell · SocialHub · **Options Son** (brouillons box `UI-CLIENT-*.md` ; commit produit à venir).
+UI boutons : MainShell · SocialHub (Amis/Groupe/Guilde + échafaudage Courrier/HdV/Coffre/Instance) · Options Son (brouillons box ; commit produit à venir).
 
 `WeatherOverlayRenderer` = **internal** (pas de fiche publique).
 
 ---
+
+## EconomyHub / InstanceHub (#32 / #33 scaffolding)
+
+| Fonction | Signature | Une ligne |
+| --- | --- | --- |
+| sendeconomyhubasync | `sendeconomyhubasync(kind, action, requestId, extra)` | 87 Query-only |
+| sendinstancehubasync | `sendinstancehubasync(kind, action, requestId, extra)` | 90 Query/Enter/Leave |
+
+**Honnêteté :** pas d’économie / donjon gameplay livrés.
 
 ## SoundService (#28 / #30)
 
