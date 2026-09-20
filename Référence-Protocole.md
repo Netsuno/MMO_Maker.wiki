@@ -19,10 +19,12 @@
 | 21–26 | Personnages | Disponible |
 | 31–32 | Interaction tuile | Disponible |
 | 34 | Patch drapeaux monde | Rejeté en prod PG |
-| 38–76 | Inventaire, combat, boutique, banque, quêtes, craft… | Disponible — voir [[Référence-Actions-joueur]] |
+| 38–76 | Inventaire, combat, boutique, banque, quêtes, craft, **environnement**… | Disponible — voir [[Référence-Actions-joueur]] |
+| 74 | EnvironmentStatePush | Disponible — cœur 38 octets + trailer optionnel `weatherKind` (u8 len + UTF-8 ≤32) ; **version reste 11** |
 | 78–79 | Modération | Disponible |
 | 80–83 | Social | **Livré** (+ HUD #27) — [[Référence-Social-Trade]] |
 | 84–86 | Trade | Filaire présent ; doc UI trade hors catch-up #27 — [[Référence-Social-Trade]] |
+| (échafaudage tip) | Auction / mail / guild bank (#32), instances (#33) | **Scaffolding only** — pas de doc gameplay complète dans ce lot |
 
 ## Hello (1)
 
@@ -112,3 +114,16 @@
 | **Rôle** | Patch drapeaux côté wire |
 | **Erreurs** | **Rejeté** en production PostgreSQL |
 | **État** | Rejet volontaire |
+
+## Environnement (74) — weatherKind
+
+`EnvironmentStatePush`
+
+| | |
+| --- | --- |
+| **Rôle** | Publie carte / région / profil météo / éclairage ; kind additif optionnel |
+| **Entrées** | Cœur historique 38 octets ; trailer optionnel `u8 length + UTF-8 WeatherKind` (plafond 32) |
+| **Sorties** | Client → `WeatherResolver` → overlay teinte / pluie |
+| **Compat** | Parseurs 4-champs ignorent le surplus ; **pas de bump** `FrogWireProtocol.Version` (reste **11**) |
+| **Debug** | F8 client : Auto → Clair → Pluie → Brouillard |
+| **État** | Disponible (#30) |

@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (Social HUD #27).
+Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (#27 · #28 SoundService · #30 ApplyWeather).
 
 ## Index
 
@@ -22,8 +22,22 @@ Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (S
 | [sendquestturninasync](#sendquestturninasync) | `sendquestturninasync(questId)` | Rend une quête |
 | [sendsocialasync](#sendsocialasync) | `sendsocialasync(kind, action, requestId, extra)` | Enveloppe sociale 80 |
 | [sendspellcastasync](#sendspellcastasync) | `sendspellcastasync(spellId, targetName)` | Lance un sort |
+| playuiclick / syncmusic / apply / applyweather | `SoundService.*` | Son MVP + gate météo |
 
-UI boutons : [MainShell](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-10-beta-release/guides/UI-CLIENT-MainShell.md) · [SocialHub](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-10-beta-release/guides/UI-CLIENT-SocialHub.md) (brouillon box ; commit produit à venir).
+UI boutons : MainShell · SocialHub · **Options Son** (brouillons box `UI-CLIENT-*.md` ; commit produit à venir).
+
+`WeatherOverlayRenderer` = **internal** (pas de fiche publique).
+
+---
+
+## SoundService (#28 / #30)
+
+| Fonction | Signature | Une ligne |
+| --- | --- | --- |
+| apply | `apply(settings)` | Settings → mixer |
+| playuiclick | `playuiclick()` | SFX clic |
+| syncmusic | `syncmusic()` | Boucle stub |
+| applyweather | `applyweather(plan)` | Ambiance mute-friendly |
 
 ---
 

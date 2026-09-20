@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Fonctions Core, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (Social HUD #27).
+Fonctions Core, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (#27 Social · #28 Audio · #30 Weather · #31 launcher stub).
 
 ## Index
 
@@ -18,6 +18,32 @@ Fonctions Core, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (Social HUD #2
 | [wireprotocolversion](#wireprotocolversion) | `wireprotocolversion()` | Version TCP Hello |
 
 
+## AudioMixer (#28)
+
+| Fonction | Signature | Une ligne |
+| --- | --- | --- |
+| apply | `apply(volumePercent, muted, musicEnabled)` | Applique Son |
+| play / shouldplay | `play(cue)` / `shouldplay(cue)` | Lecture / audible |
+| setvolume / setmuted / setmusicenabled | setters | Volume / mute / musique |
+
+Fiches box : `docs/reference/core/audiomixer-*.md`.
+
+## Weather (#30)
+
+| Fonction | Signature | Une ligne |
+| --- | --- | --- |
+| WeatherResolver.resolve | `resolve(…, publishedKind?, debug)` | Plan overlay |
+| WeatherResolver.cycle | `cycle(current)` | F8 Auto→Clair→Pluie→Brouillard |
+| WeatherCatalog.ForKind | `forkind(kind?)` | clear / rain / fog |
+| WeatherAudio.ShouldPlayAmbience | `shouldplayambience(plan, mixer)` | Mute gate |
+
+## Maintenance / launcher stub (#31)
+
+| Fonction | Signature | Une ligne |
+| --- | --- | --- |
+| ClientVersionManifest.Parse / Compare | fichiers VERSION | **Launcher stub** (pas HTTP / pas installateur) |
+| MaintenanceMessages.ToPlayerFacing | `toplayerfacing(raw?)` | Libellé joueur |
+
 ## ClientSocialRoster (HUD #27)
 
 État client opcodes 80–83. Fiches 1 fichier / méthode dans le dépôt (`docs/reference/core/clientsocialroster-*.md`, brouillon box — commit produit à venir).
@@ -32,7 +58,7 @@ Fonctions Core, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (Social HUD #2
 | friendremove / tryguildcreate / tryguildsetmotd | builders ami/guilde | Actions HUD |
 | tryparsetargetguid / accepttarget | helpers champ Guid | Saisie HUD |
 
-Aussi : `socialwirebuildrequest` / `socialwiretryparserequest` (ci-dessous). Wire version = **11**.
+Aussi : `socialwirebuildrequest` / `socialwiretryparserequest` (ci-dessous). Wire version = **11** (weather trailer 74 additif ; pas de bump).
 
 
 ---

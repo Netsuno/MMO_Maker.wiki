@@ -2,9 +2,9 @@
 
 Miroir léger des guides versionnés sur PR [#8](https://github.com/Netsuno/MMO_Maker/pull/8) (`cursor/phase10-beta-release`). Source de vérité = `docs/` dans le dépôt.
 
-> **Bêta — P10-9 docs candidate** (tip `853776e0`, 2026-09-19). Aucune sortie « prête » n’est annoncée ici. Phrase de gate **non écrite** (Orchestrator uniquement, après CI du tip exact).
+> **Bêta — P10-9 docs candidate** (tip docs historique `853776e0` ; catch-up courant `d6e59759`, 2026-09-19). Aucune sortie « prête » n’est annoncée ici. Phrase de gate **non écrite** (Orchestrator uniquement, après CI du tip exact).
 
-> **Catch-up docs (tip `d6e59759`)** — Social HUD #27 (Amis / Groupe / Guilde) : guides + wiki honnêteté opcodes 80–83. Aucune phrase READY / gate ici.
+> **Catch-up docs batch 2 (tip `d6e59759`)** — #27 Social · #28 Audio (Options Son) · #30 Weather (F8, opcode 74 trailer) · #31 Maintenance flags + **launcher stub**. Aucune phrase READY / gate ici.
 
 | Je veux jouer | Je veux créer |
 | --- | --- |
@@ -41,4 +41,4 @@ BETA_TEST_PLAN : **Deux machines physiques sont obligatoires pour les étapes 2,
 
 - Journal : [docs/STATUS.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/STATUS.md)
 - Lots P10 : [STATUS](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/STATUS.md) · [KNOWN_ISSUES](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/KNOWN_ISSUES.md) · [LOAD_REPORT](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/LOAD_REPORT.md)
-- Tip wiki aligné sur tip docs : `853776e0d75312458e47200cd5fa797ea96fd8f0`
+- Tip wiki aligné sur tip docs : `d6e59759dada9ef24849b9b985838b459c7f55b1`

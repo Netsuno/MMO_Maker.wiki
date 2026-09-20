@@ -2,7 +2,7 @@
 
 Pour qui **lance** le stack bêta — pas le joueur casual.
 
-Guide versionné : [OPERATIONS.md](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/guides/OPERATIONS.md) (tip `853776e0`).
+Tip miroir docs : `d6e59759` · Maintenance flags **#31** livrés (refus login). Guide versionné : brouillon box → commit produit à venir.
 
 ## Références
 
@@ -10,10 +10,21 @@ Guide versionné : [OPERATIONS.md](https://github.com/Netsuno/MMO_Maker/blob/cur
 | --- | --- |
 | Runbook Phase 9 | [OPERATIONS_RUNBOOK](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-09-distribution-admin-hardening/OPERATIONS_RUNBOOK.md) |
 | Backup / restore | [BACKUP_RESTORE](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-09-distribution-admin-hardening/BACKUP_RESTORE_RUNBOOK.md) |
-| Rôles PG | [POSTGRES_ROLES](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/POSTGRES_ROLES.md) |
-| Bêta comptes | [CLOSED_BETA](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/CLOSED_BETA.md) |
-| Restore preuve | [RESTORE_REPORT](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/RESTORE_REPORT.md) |
-| Charge | [LOAD_REPORT](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/LOAD_REPORT.md) |
+| Rôles PG | [POSTGRES_ROLES](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-10-beta-release/POSTGRES_ROLES.md) |
+| Bêta comptes | [CLOSED_BETA](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-10-beta-release/CLOSED_BETA.md) |
+
+## Maintenance (#31) — drapeau livré
+
+Refuse **nouveaux** login / inscription / reconnect. Sessions déjà en jeu **non** coupées (**drain = non livré**).
+
+| Levier | Usage |
+| --- | --- |
+| Config | `Maintenance:Enabled=true` (+ `AllowOperators`, `Message`, `FlagFile`) |
+| Env | `FROG_MAINTENANCE=1` |
+| Fichier | `FROG_MAINTENANCE_FILE` → écrire `1` / `on` (ou `0` / `off`) |
+| Bypass | opérateurs déjà grantés (`Frog.OpsCli operator grant`) si `AllowOperators=true` |
+
+**Launcher stub** (pas installateur / pas HTTP) : `ClientVersionManifest` + `scripts/check-client-version.sh` compare deux fichiers VERSION.
 
 ## Rappels
 
@@ -33,11 +44,10 @@ Guide versionné : [OPERATIONS.md](https://github.com/Netsuno/MMO_Maker/blob/cur
 ## Limites honnêtes (après 2026-09-19)
 
 - Menu Playtest WinForms manuel : **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.** CI Windows = `--smoke-launch` seulement.
-- Chiffrement dumps / rétention 7 / drain maintenance : incomplets, **non bloqueurs gate**.
-- Recette 2 PCs : **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.** **Deux machines physiques sont obligatoires** pour les étapes **2, 5 (WAN), 9 (éditeur distant) et 12** ; closes par cette acceptation, pas par replay agent.
+- Chiffrement dumps / rétention 7 / **drain** maintenance : incomplets. Le *drapeau* refus login (#31) est **livré**.
+- Recette 2 PCs : **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.**
 
 ## Et après ?
 
 - [[Home]]
-- [KNOWN_ISSUES](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/KNOWN_ISSUES.md)
-- [CANDIDATE_CHECKLIST](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/CANDIDATE_CHECKLIST.md)
+- [KNOWN_ISSUES](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-10-beta-release/KNOWN_ISSUES.md)

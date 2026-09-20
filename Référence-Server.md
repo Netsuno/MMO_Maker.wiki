@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Fonctions Server, A–Z (1 fichier / fonction). Tip : `ea116afa`.
+Fonctions Server, A–Z (1 fichier / fonction). Tip miroir : `d6e59759` (#31 MaintenanceService).
 
 ## Index
 
@@ -19,7 +19,10 @@ Fonctions Server, A–Z (1 fichier / fonction). Tip : `ea116afa`.
 | [tryapplyreportedpixelposition](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/reference/server/tryapplyreportedpixelposition.md) | `tryapplyreportedpixelposition(session, x, y)` | Valide sync pixel |
 | [tryauthenticateasync](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/reference/server/tryauthenticateasync.md) | `tryauthenticateasync(username, password, rateLimitKey)` | Auth compte |
 | [trygetwarpdestination](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/reference/server/trygetwarpdestination.md) | `trygetwarpdestination(mapId, tileX, tileY)` | Destination warp |
-| [tryteleporttotile](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/reference/server/tryteleporttotile.md) | `tryteleporttotile(session, targetMapId, tileX, tileY)` | Téléporte sur tuile |
+| [tryteleporttotile](https://github.com/Netsuno/MMO_Maker/blob/main/docs/reference/server/tryteleporttotile.md) | `tryteleporttotile(session, targetMapId, tileX, tileY)` | Téléporte sur tuile |
+| shouldrejectloginasync | `shouldrejectloginasync(accountId?)` | Refus login si maintenance |
+| setenabledoverride | `setenabledoverride(enabled?)` | Override in-process |
+
 
 
 > Fiches détaillées : dossier `docs/reference/server/` (1 fichier / fonction) sur PR #8.

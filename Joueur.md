@@ -1,14 +1,14 @@
 # Joueur
 
-À la fin du quickstart, tu es connecté, tu as un personnage, et tu peux te déplacer, chatter, grouper et échanger.
+À la fin du quickstart, tu es connecté, tu as un personnage, et tu peux te déplacer, chatter, grouper, régler le **Son**, et voir la **météo** (F8).
 
-Guide versionné : [PLAYER_QUICKSTART.md](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-10-beta-release/guides/PLAYER_QUICKSTART.md) (catch-up tip `d6e59759` — Social HUD #27).
+Guide versionné (brouillon box → commit produit à venir) : tip `d6e59759` — #27 Social · #28 Audio · #30 Weather · #31 Maintenance (ops).
 
 Client = **Windows 11 x64**. Playtest GUI manuel : **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.**
 
 **Bêta fermée :** compte **provisionné** (pas d’inscription ouverte). Jamais un mot de passe base de données.
 
-> Smoke `--smoke-launch` Windows CI = démarrage du shell, **pas** une partie. Recette 2 PCs : **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.** (non rejouée dans cette PR).
+> Smoke `--smoke-launch` Windows CI = démarrage du shell, **pas** une partie. Recette 2 PCs : **Accepted / skipped by owner agreement — Netsun (2026-09-19); not re-run in this PR.**
 
 ## Prérequis
 
@@ -19,11 +19,13 @@ Client = **Windows 11 x64**. Playtest GUI manuel : **Accepted / skipped by owner
 ## Parcours (résumé)
 
 1. Dézipper **hors** dépôt git → `Frog.Client.exe` (SmartScreen possible : binaire non signé).
-2. Adresse + port → **Connecter** → **Login** (compte provisionné).
+2. Adresse + port → **Connecter** → **Login** (compte provisionné). Si message **maintenance** : serveur en maintenance (ops), pas un bug d’auth.
 3. **Liste / Créer perso** → **Entrer dans le jeu**.
 4. Déplacement AZERTY ZQSD+E ou QWERTY WASD+E (rebind dans **Options**). **F1** = Aide.
-5. Chat : Global / Map / Whisper / Party / Guild.
-6. **Social HUD (#27)** — dans le dock chat, boutons contraste **Amis** / **Groupe** / **Guilde** ouvrent l’overlay onglet **Social**. Champ bas : Guid personnage / nom guilde / MOTD. Boutons : Ajouter, Inviter, Accepter, Refuser, Retirer, Quitter, Expulser, Chef, Dissoudre, Créer, MOTD (selon onglet). Slash `/friend` `/party` `/guild` `/block` restent secondaires. `/trade` = fenêtre d’échange (hors focus HUD social).
+5. **Options → Son (#28)** — slider volume ; **Muet (SFX + musique)** ; **Musique (boucle placeholder)** opt-in (défaut off). Persiste dans les settings client.
+6. **Météo F8 (#30)** — cycle debug Auto → Clair → Pluie → Brouillard (teinte overlay ; protocole **11**, opcode 74).
+7. Chat : Global / Map / Whisper / Party / Guild.
+8. **Social HUD (#27)** — dock chat **Amis** / **Groupe** / **Guilde** → overlay Social. Slash `/friend` `/party` `/guild` `/block` secondaires. `/trade` = fenêtre d’échange.
 
 Un redémarrage serveur **dissout les groupes**. Guildes / amis / blocages survivent.
 
@@ -32,11 +34,12 @@ Un redémarrage serveur **dissout les groupes**. Guildes / amis / blocages survi
 - [ ] Personnage visible sur la carte
 - [ ] Déplacement OK
 - [ ] Chat ouvrable
-- [ ] Aide (F1) et Options s’ouvrent
+- [ ] Aide (F1) et Options → Son s’ouvrent
+- [ ] F8 change la teinte météo
 - [ ] Tu ouvres **Amis** ou **Groupe** ou **Guilde** depuis le dock chat
 
 ## Et après ?
 
 - [[Bugs]] — modèle sans secret
-- [KNOWN_ISSUES](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/progress/phase-10-beta-release/KNOWN_ISSUES.md)
+- [KNOWN_ISSUES](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-10-beta-release/KNOWN_ISSUES.md)
 - [[Home]]
