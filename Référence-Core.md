@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Fonctions Core, A–Z. Style `nom(args)`. Tip : `6fe5bd97`.
+Fonctions Core, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (Social HUD #27).
 
 ## Index
 
@@ -16,6 +16,24 @@ Fonctions Core, A–Z. Style `nom(args)`. Tip : `6fe5bd97`.
 | [spelldamage](#spelldamage) | `spelldamage(attackerInt, spellPower, targetVit)` | Dégâts sort |
 | [spellpowerfrommanacost](#spellpowerfrommanacost) | `spellpowerfrommanacost(manaCost)` | Puissance depuis mana |
 | [wireprotocolversion](#wireprotocolversion) | `wireprotocolversion()` | Version TCP Hello |
+
+
+## ClientSocialRoster (HUD #27)
+
+État client opcodes 80–83. Fiches 1 fichier / méthode dans le dépôt (`docs/reference/core/clientsocialroster-*.md`, brouillon box — commit produit à venir).
+
+| Fonction | Signature | Une ligne |
+| --- | --- | --- |
+| applysnapshot | `applysnapshot(snapshot)` | Applique snapshot 82 |
+| applyevent | `applyevent(ev)` | Applique event 83 |
+| applyresult | `applyresult(result)` | Applique result 81 |
+| buildrows | `buildrows(kind)` | Lignes UI |
+| invite / accept / decline / leave / kick / transferleader / disband | builders requête | Actions HUD |
+| friendremove / tryguildcreate / tryguildsetmotd | builders ami/guilde | Actions HUD |
+| tryparsetargetguid / accepttarget | helpers champ Guid | Saisie HUD |
+
+Aussi : `socialwirebuildrequest` / `socialwiretryparserequest` (ci-dessous). Wire version = **11**.
+
 
 ---
 
@@ -155,6 +173,6 @@ Version incompatible du contrat TCP (champ Hello).
 *(constante)*
 
 **Sorties :**
-- (`ushort`) — `10` sur le tip actuel
+- (`ushort`) — `11` sur le tip actuel
 
-*Source : `FrogWireProtocol.Version`. Social 80–83 peut exiger 11 (gel).*
+*Source : `FrogWireProtocol.Version`. Wire v11 ; social 80–83 livrés ; HUD #27.*

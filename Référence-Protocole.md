@@ -1,8 +1,8 @@
-# Référence — Protocole filaire (v10)
+# Référence — Protocole filaire (v11)
 
 ← [[Référence]]
 
-**Version wire :** `FrogWireProtocol.Version = 10`  
+**Version wire :** `FrogWireProtocol.Version = 11`  
 **Source :** `Frog.Core/Enums/PacketId.cs`
 
 > Détail binaire = code + tests. Ici : rôle + entrées/sorties utiles.
@@ -15,13 +15,14 @@
 | 2–3 | Connexion compte | Disponible |
 | 6–7 | Création de compte | Disponible (bêta fermée absente) |
 | 8 / 33 / 9 | Déplacement / sync position | Disponible |
-| 15–16 | Chat | Disponible (canaux 0–2) |
+| 15–16 | Chat | Disponible (canaux Global/Map/Whisper + Party/Guild si appartenance) |
 | 21–26 | Personnages | Disponible |
 | 31–32 | Interaction tuile | Disponible |
 | 34 | Patch drapeaux monde | Rejeté en prod PG |
 | 38–76 | Inventaire, combat, boutique, banque, quêtes, craft… | Disponible — voir [[Référence-Actions-joueur]] |
 | 78–79 | Modération | Disponible |
-| 80–86 | Social / trade | Non livré — [[Référence-Social-Trade]] |
+| 80–83 | Social | **Livré** (+ HUD #27) — [[Référence-Social-Trade]] |
+| 84–86 | Trade | Filaire présent ; doc UI trade hors catch-up #27 — [[Référence-Social-Trade]] |
 
 ## Hello (1)
 

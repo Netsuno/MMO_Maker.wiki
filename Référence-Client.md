@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip : `6fe5bd97`.
+Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (Social HUD #27).
 
 ## Index
 
@@ -23,7 +23,7 @@ Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip : `6fe5bd97`.
 | [sendsocialasync](#sendsocialasync) | `sendsocialasync(kind, action, requestId, extra)` | Enveloppe sociale 80 |
 | [sendspellcastasync](#sendspellcastasync) | `sendspellcastasync(spellId, targetName)` | Lance un sort |
 
-UI boutons : [guides/UI-CLIENT-MainShell.md](../../progress/phase-10-beta-release/guides/UI-CLIENT-MainShell.md).
+UI boutons : [MainShell](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-10-beta-release/guides/UI-CLIENT-MainShell.md) · [SocialHub](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-10-beta-release/guides/UI-CLIENT-SocialHub.md) (brouillon box ; commit produit à venir).
 
 ---
 
