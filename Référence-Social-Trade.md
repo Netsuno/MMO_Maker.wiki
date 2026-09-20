@@ -4,7 +4,7 @@
 
 Source gel : [`SOCIAL_PROTOCOL_FREEZE.md`](https://github.com/Netsuno/MMO_Maker/blob/main/docs/progress/phase-10-beta-release/SOCIAL_PROTOCOL_FREEZE.md).
 
-> **Catch-up tip `d6e59759`.** Opcodes **80–83** livrés + HUD #27. **87–89** / **90–92** = échafaudage (#32/#33), pas gameplay. `FrogWireProtocol.Version = 11`.
+> **Catch-up tip `bf1677aa`.** Opcodes **80–83** livrés + HUD #27. **87–89** / **90–92** = échafaudage (#32/#33), pas gameplay. `FrogWireProtocol.Version = 11`.
 
 ## Demande sociale (80)
 

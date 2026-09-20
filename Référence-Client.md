@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip miroir : `d6e59759` (#27 · #28 · #30 · #32 EconomyHub · #33 InstanceHub).
+Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip miroir : `bf1677aa` (#27 · #28 · #30 · #32 EconomyHub · #33 InstanceHub).
 
 ## Index
 

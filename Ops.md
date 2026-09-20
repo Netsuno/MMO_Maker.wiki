@@ -2,7 +2,7 @@
 
 Pour qui **lance** le stack bêta — pas le joueur casual.
 
-Tip miroir docs : `d6e59759` · Maintenance flags **#31** livrés (refus login). Guide versionné : brouillon box → commit produit à venir.
+Tip miroir docs : `bf1677aa` · Maintenance flags **#31** livrés (refus login). Guide versionné : brouillon box → commit produit à venir.
 
 ## Références
 
