@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Fonctions Server, A–Z (1 fichier / fonction). Tip miroir : `bf1677aa` (#31 · #32 EconomyHubService · #33 InstanceHubService).
+Fonctions Server, A–Z (1 fichier / fonction). Chaque fiche a un **Exemple** C#. Tip miroir : `bf1677aa` (#31 · #32 EconomyHubService · #33 InstanceHubService).
 
 ## Index
 

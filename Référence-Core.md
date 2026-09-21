@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Fonctions Core, A–Z. Style `nom(args)`. Tip miroir : `bf1677aa` (#27 · #28 · #30 · #31 · #32 Economy · #33 Instance · #29 MovementFluidity).
+Fonctions Core, A–Z. Style `nom(args)`. Chaque fiche a un **Exemple** C#. Tip miroir : `bf1677aa` (#27 · #28 · #30 · #31 · #32 Economy · #33 Instance · #29 MovementFluidity).
 
 ## Index
 

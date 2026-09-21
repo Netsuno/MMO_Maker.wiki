@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Repositories PG, A–Z (1 fichier / fonction). Tip : `ea116afa`.
+Repositories PG, A–Z (1 fichier / fonction). Chaque fiche a un **Exemple** C#. Tip : `ea116afa`.
 
 ## Index
 

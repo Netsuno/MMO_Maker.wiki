@@ -2,7 +2,7 @@
 
 ← [[Référence]]
 
-Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Tip miroir : `bf1677aa` (#27 · #28 · #30 · #32 EconomyHub · #33 InstanceHub).
+Fonctions `FrogGameClient`, A–Z. Style `nom(args)`. Chaque fiche a un **Exemple** C#. Tip miroir : `bf1677aa` (#27 · #28 · #30 · #32 EconomyHub · #33 InstanceHub).
 
 ## Index
 

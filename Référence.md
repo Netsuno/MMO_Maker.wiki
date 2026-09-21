@@ -1,6 +1,6 @@
 # Référence
 
-Fonctions documentées : `nom(args)` · entrées/sorties typées.  
+Fonctions documentées : `nom(args)` · entrées/sorties typées · **Exemple** C# court.  
 Classement **par sous-projet**, puis **A–Z**.
 
 > Au fil de l’eau. Absent / prévu ≠ livré. Tip inventaire historique : `ea116afa`. Alignement P10-9 (2026-09-19, tip docs `853776e0`) : protocole **v11**, TLS `SslStream` (P10-5), social/trade opcodes 80–86. Pas une réécriture API massique dans ce sync.
@@ -27,6 +27,7 @@ Classement **par sous-projet**, puis **A–Z**.
 
 1. Ouvrir le sous-projet  
 2. Signature  
-3. Entrées / Sorties
+3. Entrées / Sorties  
+4. **Exemple** (C# court) — après Refus s’il y en a
 
 Dépôt : [docs/reference/](https://github.com/Netsuno/MMO_Maker/blob/cursor/phase10-beta-release/docs/reference/README.md). Guides UI boutons → `guides/UI-CLIENT-MainShell.md`, pas ici.
